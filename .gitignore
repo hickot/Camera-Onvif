@@ -1,0 +1,12 @@
+bin/
+obj/
+publish/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+*.log
+*.tmp
+*.cache
+appicon.png
